@@ -30,8 +30,8 @@ jobs:
 
       - name: Commit and push changes
         run: |
-          git config user.name "fadli154"
-          git config user.email "241730042.fadlihifziansyah@uinbanten.ac.id"
+          git config user.name "riverry25"
+          git config user.email "yusri776@gmail.com"
           git add LAST_UPDATED
           if ! git diff --cached --quiet; then
             git commit -m "There was nothing here."
